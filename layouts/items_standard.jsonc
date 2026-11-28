@@ -51,6 +51,18 @@
                 "text": "  Break Man didn't appear after \n  defeating all 4? \n  Press Select a few more times\n",
                 "h_alignment": "left",
                 "margin": "5,5,5,5"
+            },
+            {
+                "type": "text",
+                "text": "  Need to return to an earlier  \n  Wily stage? \n  Hold Select while entering Break Man\n",
+                "h_alignment": "left",
+                "margin": "5,5,5,5"
+            },
+            {
+                "type": "text",
+                "text": "  Need to exit a stage early? \n  Hold A+B+Select+Start\n",
+                "h_alignment": "left",
+                "margin": "5,5,5,5"
             }
         ]
     }
