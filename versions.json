@@ -1,6 +1,14 @@
 {
     "versions": [
         {
+            "package_version": "0.0.2.4",
+            "download_url": "https://github.com/drothe/megaman3-ap-poptracker/releases/download/v0.0.2.4/megaman3-ap-poptracker.zip",
+            "sha256": "00e4978bad0afe677c7639917a6909d12d43f00b2331429cd99752f47fbe890f",
+            "changelog": [
+                "Added additional text hints"
+            ]
+        },
+        {
             "package_version": "0.0.2.3",
             "download_url": "https://github.com/drothe/megaman3-ap-poptracker/releases/download/v0.0.2.3/megaman3-ap-poptracker.zip",
             "sha256": "d2108753819e165fa67cd9d23cd4cf7c41dfcf423a9251792734252680b65cb1",
